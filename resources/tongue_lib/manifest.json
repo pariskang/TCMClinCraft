@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "description": "Tongue-library manifest. Records map label-sets (in CliniCraft-TCM's 舌象 taxonomy) to image references, so the Zheng-Xiang engine can select a real tongue image consistent with a case's pattern. Image files are NOT shipped (licensing); populate `ref` after obtaining a source dataset.",
+    "recommended_source": {
+      "name": "TCM-Tongue (Intelligent-tongue-diagnosis-detection-dataset)",
+      "paper": "arXiv:2507.18288",
+      "download": "https://datadryad.org/dataset/doi:10.5061/dryad.1c59zw48r",
+      "code": "https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset",
+      "license": "CC0-1.0 (Dryad public-domain dedication) — redistributable",
+      "size": "6719 images, 20 pathology classes, physician-double-verified",
+      "note": "Object-detection labels in COCO/YOLO/VOC. Map its 20 classes onto the labels below, then point each record's `ref` at the matching image id."
+    },
+    "alternative_source": {
+      "name": "TonguExpert (Phenomics 2025)",
+      "download": "https://www.biosino.org/TonguExpert/index",
+      "license": "UNKNOWN — do NOT redistribute images; reference the phenotype schema only"
+    },
+    "class_map_TCM_Tongue": {
+      "健康舌": ["淡红", "薄白"], "剥苔舌": ["剥落"], "红舌": ["红"], "紫舌": ["青紫"],
+      "胖大舌": ["胖大"], "瘦舌": ["瘦薄"], "红点舌": ["点刺"], "裂纹舌": ["裂纹"],
+      "齿痕舌": ["齿痕"], "白苔": ["白苔"], "黄苔": ["黄苔"], "黑苔": ["黑苔"], "滑苔": ["滑"]
+    }
+  },
+  "records": [
+    {"ref": "images/normal_0001.jpg", "labels": ["淡红", "薄白"], "dataset": "TCM-Tongue", "syndrome_hint": "平人"},
+    {"ref": "images/yangxu_0001.jpg", "labels": ["淡白", "胖大", "齿痕", "白苔", "滑"], "dataset": "TCM-Tongue", "syndrome_hint": "阳虚/脾肾阳虚"},
+    {"ref": "images/qixue_xu_0001.jpg", "labels": ["淡白", "瘦薄", "薄白"], "dataset": "TCM-Tongue", "syndrome_hint": "气血两虚"},
+    {"ref": "images/shire_0001.jpg", "labels": ["红", "黄苔", "腻"], "dataset": "TCM-Tongue", "syndrome_hint": "湿热"},
+    {"ref": "images/yinxu_0001.jpg", "labels": ["红", "裂纹", "少苔"], "dataset": "TCM-Tongue", "syndrome_hint": "阴虚"},
+    {"ref": "images/xueyu_0001.jpg", "labels": ["青紫", "瘀斑"], "dataset": "TCM-Tongue", "syndrome_hint": "血瘀"},
+    {"ref": "images/tanshi_0001.jpg", "labels": ["胖大", "白苔", "腻"], "dataset": "TCM-Tongue", "syndrome_hint": "痰湿"},
+    {"ref": "images/rexheng_0001.jpg", "labels": ["绛", "黄苔", "燥"], "dataset": "TCM-Tongue", "syndrome_hint": "热盛伤津"},
+    {"ref": "images/reti_0001.jpg", "labels": ["红", "点刺", "黄苔"], "dataset": "TCM-Tongue", "syndrome_hint": "血分热盛"},
+    {"ref": "images/shiji_0001.jpg", "labels": ["厚", "腻", "腐"], "dataset": "TCM-Tongue", "syndrome_hint": "食积"}
+  ]
+}

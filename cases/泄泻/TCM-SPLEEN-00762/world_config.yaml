@@ -1,0 +1,77 @@
+case_id: TCM-SPLEEN-00762
+source:
+  provenance: structured_record
+  deid: GB/T42460
+  contamination_free: true
+strata:
+  difficulty: hard
+  disease_cn: 泄泻
+  icd11_tm: ''
+  gbt15657: ''
+  specialty: 脾胃病
+  bianzheng_system: 脏腑辨证
+  perception_tier: T1
+presentation_md_ref: presentation.md
+world_config:
+  seed: 54175
+  zheng_xiang:
+    consensus_pattern: 大肠湿热证
+    pattern_elements:
+      location:
+      - 大肠
+      - 脾
+      nature:
+      - 湿
+      - 热
+    tongue:
+      source: dataset_selected
+      ref: null
+      labels:
+      - 红
+      - 黄苔
+      - 腻
+      dataset: null
+    pulse:
+      overall: 滑数
+      positions:
+        寸:
+          左: 滑数
+          右: 滑数
+        关:
+          左: 滑数
+          右: 滑数
+        尺:
+          左: 滑数
+          右: 滑数
+    complexion: 面赤
+    shen: 得神
+    posture: ''
+    voice: 语声高亢
+    breath: ''
+    odor: ''
+    abdomen: ''
+    skin: ''
+    symptoms:
+    - 腹痛即泻
+    - 泻下急迫
+    - 肛门灼热
+    - 大便黄褐臭秽
+    collateral: ''
+    inquiry:
+      寒热: 身上发热，怕热
+      二便: 泻下黄臭、小便short黄
+      饮食口味: 口渴口苦
+  followups:
+  - visit: 复诊
+    after_formula: 葛根芩连汤加减
+    delta:
+      腹痛即泻: 减
+      肛门灼热: 减
+    score_change: -7
+  patient:
+    age: 34
+    sex: M
+    persona: 平和
+    disclosure: 直陈
+paired_case_id: TCM-SPLEEN-00761
+paired_relation: 同病异治

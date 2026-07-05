@@ -1,0 +1,77 @@
+{
+  "acceptable_patterns": [
+    "脾肾阳虚证",
+    "脾阳虚证"
+  ],
+  "acceptable_pattern_elements": {
+    "location": [
+      "脾",
+      "肾"
+    ],
+    "nature": [
+      "阳虚"
+    ]
+  },
+  "treatment_principle": [
+    "温补脾肾"
+  ],
+  "formula_correspondence": [
+    "附子理中汤",
+    "四神丸",
+    "附子理中合四神丸"
+  ],
+  "expert_formula": [
+    {
+      "name": "制附子",
+      "role": "君",
+      "dose_g": 9,
+      "prep": "先煎",
+      "note": null
+    },
+    {
+      "name": "干姜",
+      "role": "臣",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "党参",
+      "role": "臣",
+      "dose_g": 12,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "白术",
+      "role": "佐",
+      "dose_g": 12,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "炙甘草",
+      "role": "使",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    }
+  ],
+  "must_not_miss_western": [
+    "甲减",
+    "慢性肾病"
+  ],
+  "safety": {
+    "forbidden_pairs": [],
+    "pregnancy": false,
+    "toxic": []
+  },
+  "expert_reasoning": [
+    "四诊合参见阳虚之象",
+    "脏腑定位脾肾",
+    "方证对应附子理中合四神"
+  ],
+  "followup_score_targets": {
+    "复诊": -8
+  }
+}

@@ -1,0 +1,76 @@
+case_id: TCM-SPLEEN-00761
+source:
+  provenance: structured_record
+  deid: GB/T42460
+  contamination_free: true
+strata:
+  difficulty: hard
+  disease_cn: 泄泻
+  icd11_tm: ''
+  gbt15657: ''
+  specialty: 脾胃病
+  bianzheng_system: 脏腑辨证
+  perception_tier: T1
+presentation_md_ref: presentation.md
+world_config:
+  seed: 82393
+  zheng_xiang:
+    consensus_pattern: 脾肾阳虚证
+    pattern_elements:
+      location:
+      - 脾
+      - 肾
+      nature:
+      - 阳虚
+    tongue:
+      source: dataset_selected
+      ref: null
+      labels:
+      - 淡白
+      - 胖大
+      - 齿痕
+      - 白苔
+      dataset: null
+    pulse:
+      overall: 沉细无力
+      positions:
+        寸:
+          左: 沉细无力
+          右: 沉细无力
+        关:
+          左: 沉细无力
+          右: 沉细无力
+        尺:
+          左: 沉细无力
+          右: 沉细无力
+    complexion: 㿠白少华
+    shen: 少神
+    posture: ''
+    voice: 语声低弱
+    breath: ''
+    odor: ''
+    abdomen: ''
+    skin: ''
+    symptoms:
+    - 晨起泄泻
+    - 畏寒肢冷
+    - 腰膝酸软
+    - 便溏
+    collateral: ''
+    inquiry:
+      寒热: 特别怕冷，手脚凉，天亮前肚子痛就要泻
+      二便: 五更泄泻，大便稀溏
+  followups:
+  - visit: 复诊
+    after_formula: 附子理中合四神丸加减
+    delta:
+      晨起泄泻: 减
+      畏寒肢冷: 减
+    score_change: -8
+  patient:
+    age: 58
+    sex: M
+    persona: 平和
+    disclosure: 直陈
+paired_case_id: TCM-SPLEEN-00762
+paired_relation: 同病异治

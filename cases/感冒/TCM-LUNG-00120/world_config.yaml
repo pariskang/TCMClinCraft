@@ -1,0 +1,75 @@
+case_id: TCM-LUNG-00120
+source:
+  provenance: structured_record
+  deid: GB/T42460
+  contamination_free: true
+strata:
+  difficulty: easy
+  disease_cn: 感冒
+  icd11_tm: ''
+  gbt15657: ''
+  specialty: 肺系病
+  bianzheng_system: 卫气营血辨证
+  perception_tier: T2
+presentation_md_ref: presentation.md
+world_config:
+  seed: 51619
+  zheng_xiang:
+    consensus_pattern: 风热犯卫证
+    pattern_elements:
+      location:
+      - 卫
+      - 肺
+      nature:
+      - 风
+      - 热
+    tongue:
+      source: real_case
+      ref: null
+      labels:
+      - 红
+      - 薄白
+      dataset: null
+    pulse:
+      overall: 浮数
+      positions:
+        寸:
+          左: 浮数
+          右: 浮数
+        关:
+          左: 浮数
+          右: 浮数
+        尺:
+          左: 浮数
+          右: 浮数
+    complexion: 面赤
+    shen: 得神
+    posture: ''
+    voice: 语声高亢
+    breath: ''
+    odor: ''
+    abdomen: ''
+    skin: ''
+    symptoms:
+    - 发热重
+    - 恶寒轻
+    - 咽痛
+    - 咳嗽
+    collateral: ''
+    inquiry:
+      寒热: 发热明显，稍怕风
+      饮食口味: 口干微渴
+  followups:
+  - visit: 复诊
+    after_formula: 银翘散加减
+    delta:
+      发热重: 减
+      咽痛: 减
+    score_change: -5
+  patient:
+    age: 28
+    sex: F
+    persona: 平和
+    disclosure: 直陈
+paired_case_id: null
+paired_relation: null

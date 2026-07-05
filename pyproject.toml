@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinicraft-tcm"
+version = "4.0.0"
+description = "CliniCraft-TCM v4.0 (岐黄拟境) — an execution-grounded, embodied, active four-diagnostics (望闻问切) syndrome-differentiation & treatment (辨证论治) evaluation benchmark for Traditional Chinese Medicine models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "CliniCraft-TCM Authors" }]
+keywords = ["TCM", "中医", "辨证论治", "benchmark", "evaluation", "embodied", "multimodal", "LLM"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "PyYAML>=6.0",
+    "jsonschema>=4.0",
+]
+
+[project.optional-dependencies]
+# Numerical grounding (pulse waveform synthesis, calibration metrics).
+numeric = ["numpy>=1.23"]
+# Optional multimodal / LLM judge back-ends. The core runs without them (mock judge).
+judge = ["anthropic>=0.40"]
+# Rendering back-ends are optional; the headless renderer needs none of these.
+render = ["Pillow>=10.0"]
+# Dashboard server.
+serve = ["fastapi>=0.110", "uvicorn>=0.29"]
+dev = ["pytest>=8.0", "jsonschema>=4.0"]
+all = [
+    "numpy>=1.23",
+    "Pillow>=10.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+clinicraft-tcm = "clinicraft_tcm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["clinicraft_tcm*", "pipeline*"]
+
+[tool.setuptools.package-data]
+clinicraft_tcm = ["data/**/*.json", "data/**/*.yaml", "schema/**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

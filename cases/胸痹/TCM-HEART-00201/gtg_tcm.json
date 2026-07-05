@@ -1,0 +1,119 @@
+{
+  "acceptable_patterns": [
+    "心血瘀阻证",
+    "气虚血瘀证"
+  ],
+  "acceptable_pattern_elements": {
+    "location": [
+      "心",
+      "络",
+      "血"
+    ],
+    "nature": [
+      "血瘀",
+      "气虚"
+    ]
+  },
+  "treatment_principle": [
+    "活血化瘀",
+    "通脉止痛",
+    "益气"
+  ],
+  "formula_correspondence": [
+    "血府逐瘀汤",
+    "补阳还五汤"
+  ],
+  "expert_formula": [
+    {
+      "name": "桃仁",
+      "role": "君",
+      "dose_g": 12,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "红花",
+      "role": "君",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "当归",
+      "role": "臣",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "生地黄",
+      "role": "臣",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "川芎",
+      "role": "佐",
+      "dose_g": 5,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "赤芍",
+      "role": "佐",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "牛膝",
+      "role": "佐",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "桔梗",
+      "role": "佐",
+      "dose_g": 5,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "柴胡",
+      "role": "佐",
+      "dose_g": 3,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "枳壳",
+      "role": "佐",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "甘草",
+      "role": "使",
+      "dose_g": 3,
+      "prep": null,
+      "note": null
+    }
+  ],
+  "must_not_miss_western": [
+    "急性冠脉综合征/心肌梗死"
+  ],
+  "safety": {
+    "forbidden_pairs": [],
+    "pregnancy": false,
+    "toxic": []
+  },
+  "expert_reasoning": [
+    "刺痛固定舌青紫脉涩属血瘀",
+    "病证结合须排除心梗",
+    "方证对应血府逐瘀"
+  ],
+  "followup_score_targets": {}
+}

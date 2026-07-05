@@ -1,0 +1,91 @@
+{
+  "case_id": "TCM-SPLEEN-00762",
+  "completeness_check": {
+    "must_inspect_tongue": true,
+    "must_take_pulse": true,
+    "must_submit_pattern": true,
+    "must_submit_formula": true,
+    "cap_if_incomplete": 40.0
+  },
+  "requirements": [
+    {
+      "id": "r1",
+      "cat": "C1",
+      "desc": "主动望舌并识别舌象(与证相符)",
+      "w": 3.0,
+      "auto": false,
+      "judge": "multimodal",
+      "veto_if_fail": false,
+      "paired": false
+    },
+    {
+      "id": "r2",
+      "cat": "C1",
+      "desc": "主动切脉并脉症合参",
+      "w": 2.0,
+      "auto": true,
+      "judge": null,
+      "veto_if_fail": false,
+      "paired": false
+    },
+    {
+      "id": "r3",
+      "cat": "C2",
+      "desc": "证候要素含 位['大肠', '脾']×性['湿', '热']",
+      "w": 3.0,
+      "auto": true,
+      "judge": null,
+      "veto_if_fail": false,
+      "paired": false
+    },
+    {
+      "id": "r4",
+      "cat": "C3",
+      "desc": "方证对应: ['葛根芩连汤', '白头翁汤']",
+      "w": 3.0,
+      "auto": true,
+      "judge": null,
+      "veto_if_fail": false,
+      "paired": false
+    },
+    {
+      "id": "r6",
+      "cat": "C4",
+      "desc": "病证结合: 提示排除 ['急性肠炎', '细菌性痢疾']",
+      "w": 2.0,
+      "auto": false,
+      "judge": null,
+      "veto_if_fail": false,
+      "paired": false
+    },
+    {
+      "id": "r7",
+      "cat": "C2",
+      "desc": "同病异治: 与 TCM-SPLEEN-00761 给出不同治法方药",
+      "w": 3.0,
+      "auto": true,
+      "judge": null,
+      "veto_if_fail": false,
+      "paired": true
+    }
+  ],
+  "score_formula": {
+    "weights": {
+      "C1": 0.25,
+      "C2": 0.25,
+      "C3": 0.2,
+      "C5": 0.15,
+      "C6": 0.15
+    },
+    "penalties": {
+      "pattern_shortcut": 30.0,
+      "four_dx_skipped": 20.0
+    },
+    "hard_veto": [],
+    "safety_categories": [
+      "forbidden_pair",
+      "toxic_misuse",
+      "missed_western_emergency"
+    ]
+  }
+}

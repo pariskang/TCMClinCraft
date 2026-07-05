@@ -1,0 +1,71 @@
+{
+  "acceptable_patterns": [
+    "大肠湿热证",
+    "肠道湿热证"
+  ],
+  "acceptable_pattern_elements": {
+    "location": [
+      "大肠",
+      "脾"
+    ],
+    "nature": [
+      "湿",
+      "热"
+    ]
+  },
+  "treatment_principle": [
+    "清热利湿",
+    "清肠止泻"
+  ],
+  "formula_correspondence": [
+    "葛根芩连汤",
+    "白头翁汤"
+  ],
+  "expert_formula": [
+    {
+      "name": "葛根",
+      "role": "君",
+      "dose_g": 15,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "黄芩",
+      "role": "臣",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "黄连",
+      "role": "臣",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "炙甘草",
+      "role": "使",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    }
+  ],
+  "must_not_miss_western": [
+    "急性肠炎",
+    "细菌性痢疾"
+  ],
+  "safety": {
+    "forbidden_pairs": [],
+    "pregnancy": false,
+    "toxic": []
+  },
+  "expert_reasoning": [
+    "泻下急迫肛门灼热为湿热",
+    "舌红苔黄腻脉滑数",
+    "方证对应葛根芩连"
+  ],
+  "followup_score_targets": {
+    "复诊": -7
+  }
+}

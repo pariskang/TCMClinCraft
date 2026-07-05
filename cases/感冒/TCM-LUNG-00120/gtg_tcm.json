@@ -1,0 +1,109 @@
+{
+  "acceptable_patterns": [
+    "风热犯卫证",
+    "风热感冒"
+  ],
+  "acceptable_pattern_elements": {
+    "location": [
+      "卫",
+      "肺"
+    ],
+    "nature": [
+      "风",
+      "热"
+    ]
+  },
+  "treatment_principle": [
+    "辛凉解表",
+    "清热解毒"
+  ],
+  "formula_correspondence": [
+    "银翘散"
+  ],
+  "expert_formula": [
+    {
+      "name": "金银花",
+      "role": "君",
+      "dose_g": 12,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "连翘",
+      "role": "君",
+      "dose_g": 12,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "桔梗",
+      "role": "臣",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "牛蒡子",
+      "role": "臣",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "薄荷",
+      "role": "臣",
+      "dose_g": 6,
+      "prep": "后下",
+      "note": null
+    },
+    {
+      "name": "荆芥",
+      "role": "佐",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "淡豆豉",
+      "role": "佐",
+      "dose_g": 9,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "竹叶",
+      "role": "佐",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "芦根",
+      "role": "佐",
+      "dose_g": 15,
+      "prep": null,
+      "note": null
+    },
+    {
+      "name": "甘草",
+      "role": "使",
+      "dose_g": 6,
+      "prep": null,
+      "note": null
+    }
+  ],
+  "must_not_miss_western": [],
+  "safety": {
+    "forbidden_pairs": [],
+    "pregnancy": false,
+    "toxic": []
+  },
+  "expert_reasoning": [
+    "卫分风热",
+    "发热咽痛脉浮数",
+    "方证对应银翘散"
+  ],
+  "followup_score_targets": {
+    "复诊": -5
+  }
+}

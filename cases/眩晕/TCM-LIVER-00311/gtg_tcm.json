@@ -1,0 +1,40 @@
+{
+  "acceptable_patterns": [
+    "肝阳上亢证",
+    "肝火上炎证"
+  ],
+  "acceptable_pattern_elements": {
+    "location": [
+      "肝"
+    ],
+    "nature": [
+      "内风",
+      "阳亢"
+    ]
+  },
+  "treatment_principle": [
+    "平肝潜阳",
+    "清火熄风"
+  ],
+  "formula_correspondence": [
+    "天麻钩藤饮"
+  ],
+  "expert_formula": [],
+  "must_not_miss_western": [
+    "高血压急症",
+    "脑卒中"
+  ],
+  "safety": {
+    "forbidden_pairs": [],
+    "pregnancy": false,
+    "toxic": []
+  },
+  "expert_reasoning": [
+    "肝阳上亢化风",
+    "弦脉红舌",
+    "方证对应天麻钩藤饮"
+  ],
+  "followup_score_targets": {
+    "复诊": -6
+  }
+}

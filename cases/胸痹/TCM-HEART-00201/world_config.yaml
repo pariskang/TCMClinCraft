@@ -1,0 +1,70 @@
+case_id: TCM-HEART-00201
+source:
+  provenance: structured_record
+  deid: GB/T42460
+  contamination_free: true
+strata:
+  difficulty: hard
+  disease_cn: 胸痹
+  icd11_tm: ''
+  gbt15657: ''
+  specialty: 心系病
+  bianzheng_system: 脏腑辨证
+  perception_tier: T1
+presentation_md_ref: presentation.md
+world_config:
+  seed: 89276
+  zheng_xiang:
+    consensus_pattern: 心血瘀阻证
+    pattern_elements:
+      location:
+      - 心
+      - 络
+      - 血
+      nature:
+      - 血瘀
+      - 气虚
+    tongue:
+      source: real_case
+      ref: null
+      labels:
+      - 青紫
+      - 瘀斑
+      dataset: null
+    pulse:
+      overall: 涩
+      positions:
+        寸:
+          左: 涩
+          右: 涩
+        关:
+          左: 涩
+          右: 涩
+        尺:
+          左: 涩
+          右: 涩
+    complexion: 面色晦暗青紫
+    shen: 少神
+    posture: ''
+    voice: 语声低弱
+    breath: ''
+    odor: ''
+    abdomen: ''
+    skin: ''
+    symptoms:
+    - 胸闷刺痛
+    - 痛处固定
+    - 心悸
+    - 夜间加重
+    collateral: ''
+    inquiry:
+      胸腹: 胸口刺痛、位置固定
+      睡眠: 夜间痛醒
+  followups: []
+  patient:
+    age: 63
+    sex: M
+    persona: 平和
+    disclosure: 直陈
+paired_case_id: null
+paired_relation: null

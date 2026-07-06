@@ -1,0 +1,74 @@
+case_id: TCM-LIVER-00311
+source:
+  provenance: structured_record
+  deid: GB/T42460
+  contamination_free: true
+strata:
+  difficulty: medium
+  disease_cn: 眩晕
+  icd11_tm: ''
+  gbt15657: ''
+  specialty: 脑病
+  bianzheng_system: 脏腑辨证
+  perception_tier: T1
+presentation_md_ref: presentation.md
+world_config:
+  seed: 66519
+  zheng_xiang:
+    consensus_pattern: 肝阳上亢证
+    pattern_elements:
+      location:
+      - 肝
+      nature:
+      - 内风
+      - 阳亢
+    tongue:
+      source: real_case
+      ref: null
+      labels:
+      - 红
+      - 黄苔
+      dataset: null
+    pulse:
+      overall: 弦
+      positions:
+        寸:
+          左: 弦
+          右: 弦
+        关:
+          左: 弦
+          右: 弦
+        尺:
+          左: 弦
+          右: 弦
+    complexion: 面赤
+    shen: 得神
+    posture: ''
+    voice: 语声如常
+    breath: ''
+    odor: ''
+    abdomen: ''
+    skin: ''
+    symptoms:
+    - 眩晕耳鸣
+    - 头胀痛
+    - 面红目赤
+    - 急躁易怒
+    collateral: ''
+    inquiry:
+      睡眠: 失眠多梦
+      病因: 生气后加重
+      耳目: 耳鸣目赤
+  followups:
+  - visit: 复诊
+    after_formula: 天麻钩藤饮加减
+    delta:
+      眩晕耳鸣: 减
+    score_change: -6
+  patient:
+    age: 52
+    sex: F
+    persona: 平和
+    disclosure: 直陈
+paired_case_id: null
+paired_relation: null
